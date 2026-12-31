@@ -8,7 +8,6 @@
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/ext_power.h>
 #include <dt-bindings/zmk/keys.h>
-#include <dt-bindings/zmk/pointing.h>
 
 / {
     macros {
@@ -83,10 +82,10 @@
 
             display-name = "Lower";
             bindings = <
-&kp LEFT_COMMAND  &kp LG(SPACE)    &kp LA(SPACE)  &ext_power EP_ON  &bt BT_CLR_ALL  &bt BT_NXT    &kp N7        &kp N8        &kp N9            &kp ASTERISK  &kp SLASH   &kp RIGHT_ALT
-&kp LEFT_SHIFT    &kp PRINTSCREEN  &kp LC(A)      &kp UP_ARROW      &trans          &kp LC(X)     &kp NUMBER_4  &kp N5        &kp NUMBER_6      &kp PLUS      &kp MINUS   &trans
-&kp LC(C)         &trans           &kp LEFT       &kp DOWN          &kp RIGHT       &kp LC(V)     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3      &kp N0        &kp PERIOD  &kp EQUAL
-                                                  &kp LEFT_ALT      &trans          &kp SPACE     &kp RET       &trans        &kp LEFT_COMMAND
+&kp CAPSLOCK    &kp LG(SPACE)  &kp LA(SPACE)  &ext_power EP_ON  &bt BT_CLR_ALL  &bt BT_NXT    &kp N7        &kp N8        &kp N9            &kp ASTERISK  &kp SLASH   &kp DELETE
+&kp LEFT_SHIFT  &kp PAGE_UP    &kp HOME       &kp UP_ARROW      &kp END         &kp LC(X)     &kp NUMBER_4  &kp N5        &kp NUMBER_6      &kp PLUS      &kp MINUS   &kp EQUAL
+&kp LC(C)       &kp PAGE_DOWN  &kp LEFT       &kp DOWN          &kp RIGHT       &kp LC(V)     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3      &kp N0        &kp PERIOD  &kp RIGHT_ALT
+                                              &kp LEFT_ALT      &trans          &kp SPACE     &kp RET       &trans        &kp LEFT_COMMAND
             >;
         };
 
@@ -99,10 +98,10 @@
 
             display-name = "Raise";
             bindings = <
-&kp TAB    &kp EXCL          &kp AT    &kp HASH      &kp DLLR   &kp PRCNT            &kp CARET  &kp AMPS   &kp ASTERISK      &kp LPAR          &kp RPAR           &kp BACKSLASH
-&kp LCTRL  &mmv MOVE_Y(500)  &trans    &kp UP_ARROW  &trans     &kp K_VOLUME_UP      &kp MINUS  &kp EQUAL  &kp LBKT          &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp TILDE
-&kp LSHFT  &trans            &kp LEFT  &kp DOWN      &kp RIGHT  &kp K_VOLUME_DOWN    &kp UNDER  &kp PLUS   &kp LBRC          &kp LEFT_BRACE    &kp RIGHT_BRACE    &kp TILDE
-                                       &kp LEFT_ALT  &trans     &kp SPACE            &kp RET    &trans     &kp LEFT_COMMAND
+&kp CAPS        &kp EXCL       &kp AT    &kp HASH      &kp DLLR   &kp PRCNT    &kp CARET  &kp AMPS      &kp ASTERISK      &kp LPAR          &kp RPAR           &kp BACKSLASH
+&kp LEFT_SHIFT  &kp PAGE_UP    &kp HOME  &kp UP_ARROW  &kp END    &kp LC(X)    &kp MINUS  &kp UP_ARROW  &kp PRINTSCREEN   &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp RIGHT_SHIFT
+&kp LC(C)       &kp PAGE_DOWN  &kp LEFT  &kp DOWN      &kp RIGHT  &kp LC(V)    &kp LEFT   &kp DOWN      &kp RIGHT         &kp LEFT_BRACE    &kp RIGHT_BRACE    &kp GRAVE
+                                         &kp LEFT_ALT  &trans     &kp SPACE    &kp RET    &trans        &kp LEFT_COMMAND
             >;
         };
 
